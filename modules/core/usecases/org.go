@@ -6,13 +6,13 @@ import (
 	"context"
 	"errors"
 
-	"github.com/dzungtran/echo-rest-api/modules/core/domains"
-	"github.com/dzungtran/echo-rest-api/modules/core/dto"
-	"github.com/dzungtran/echo-rest-api/modules/core/repositories"
-	"github.com/dzungtran/echo-rest-api/pkg/contexts"
-	"github.com/dzungtran/echo-rest-api/pkg/cue"
-	sqlTools "github.com/dzungtran/echo-rest-api/pkg/sql-tools"
-	"github.com/dzungtran/echo-rest-api/pkg/utils"
+	"github.com/Hasal/zebra/modules/core/domains"
+	"github.com/Hasal/zebra/modules/core/dto"
+	"github.com/Hasal/zebra/modules/core/repositories"
+	"github.com/Hasal/zebra/pkg/contexts"
+	"github.com/Hasal/zebra/pkg/cue"
+	sqlTools "github.com/Hasal/zebra/pkg/sql-tools"
+	"github.com/Hasal/zebra/pkg/utils"
 	"github.com/jinzhu/copier"
 )
 

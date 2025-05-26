@@ -1,4 +1,4 @@
-module github.com/dzungtran/echo-rest-api
+module github.com/Hasal/zebra
 
 go 1.21
 

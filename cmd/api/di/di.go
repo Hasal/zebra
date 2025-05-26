@@ -3,14 +3,14 @@ package di
 import (
 	"io/fs"
 
-	"github.com/dzungtran/echo-rest-api/config"
-	"github.com/dzungtran/echo-rest-api/infrastructure/datastore"
-	"github.com/dzungtran/echo-rest-api/modules/core"
-	coreTemplates "github.com/dzungtran/echo-rest-api/modules/core/handlers/templates"
-	"github.com/dzungtran/echo-rest-api/modules/projects"
-	"github.com/dzungtran/echo-rest-api/pkg/logger"
-	"github.com/dzungtran/echo-rest-api/pkg/middlewares"
-	sqlTools "github.com/dzungtran/echo-rest-api/pkg/sql-tools"
+	"github.com/Hasal/zebra/config"
+	"github.com/Hasal/zebra/infrastructure/datastore"
+	"github.com/Hasal/zebra/modules/core"
+	coreTemplates "github.com/Hasal/zebra/modules/core/handlers/templates"
+	"github.com/Hasal/zebra/modules/projects"
+	"github.com/Hasal/zebra/pkg/logger"
+	"github.com/Hasal/zebra/pkg/middlewares"
+	sqlTools "github.com/Hasal/zebra/pkg/sql-tools"
 	"github.com/labstack/echo/v4"
 	"go.uber.org/dig"
 )

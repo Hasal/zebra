@@ -5,10 +5,10 @@ import (
 	"io/ioutil"
 	"strings"
 
-	"github.com/dzungtran/echo-rest-api/cmd/api/di"
-	"github.com/dzungtran/echo-rest-api/config"
-	"github.com/dzungtran/echo-rest-api/infrastructure/datastore"
-	"github.com/dzungtran/echo-rest-api/pkg/logger"
+	"github.com/Hasal/zebra/cmd/api/di"
+	"github.com/Hasal/zebra/config"
+	"github.com/Hasal/zebra/infrastructure/datastore"
+	"github.com/Hasal/zebra/pkg/logger"
 	"github.com/labstack/echo/v4"
 )
 

@@ -7,9 +7,9 @@ import (
 	"time"
 
 	"github.com/Masterminds/squirrel"
-	"github.com/dzungtran/echo-rest-api/pkg/constants"
-	"github.com/dzungtran/echo-rest-api/pkg/contexts"
-	"github.com/dzungtran/echo-rest-api/pkg/utils"
+	"github.com/Hasal/zebra/pkg/constants"
+	"github.com/Hasal/zebra/pkg/contexts"
+	"github.com/Hasal/zebra/pkg/utils"
 )
 
 type options struct {

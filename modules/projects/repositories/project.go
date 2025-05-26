@@ -6,12 +6,12 @@ import (
 	"errors"
 
 	"github.com/Masterminds/squirrel"
-	"github.com/dzungtran/echo-rest-api/infrastructure/datastore"
-	"github.com/dzungtran/echo-rest-api/modules/projects/domains"
-	"github.com/dzungtran/echo-rest-api/pkg/constants"
-	"github.com/dzungtran/echo-rest-api/pkg/contexts"
-	sqlTools "github.com/dzungtran/echo-rest-api/pkg/sql-tools"
-	"github.com/dzungtran/echo-rest-api/pkg/utils"
+	"github.com/Hasal/zebra/infrastructure/datastore"
+	"github.com/Hasal/zebra/modules/projects/domains"
+	"github.com/Hasal/zebra/pkg/constants"
+	"github.com/Hasal/zebra/pkg/contexts"
+	sqlTools "github.com/Hasal/zebra/pkg/sql-tools"
+	"github.com/Hasal/zebra/pkg/utils"
 	"github.com/jmoiron/sqlx"
 )
 

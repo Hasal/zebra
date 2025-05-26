@@ -3,8 +3,8 @@ package utils
 import (
 	"strconv"
 
-	"github.com/dzungtran/echo-rest-api/pkg/constants"
-	"github.com/dzungtran/echo-rest-api/pkg/logger"
+	"github.com/Hasal/zebra/pkg/constants"
+	"github.com/Hasal/zebra/pkg/logger"
 	"github.com/labstack/echo/v4"
 )
 

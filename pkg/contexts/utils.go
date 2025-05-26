@@ -1,9 +1,9 @@
 package contexts
 
 import (
-	coreDomains "github.com/dzungtran/echo-rest-api/modules/core/domains"
-	projectDomains "github.com/dzungtran/echo-rest-api/modules/projects/domains"
-	"github.com/dzungtran/echo-rest-api/pkg/constants"
+	coreDomains "github.com/Hasal/zebra/modules/core/domains"
+	projectDomains "github.com/Hasal/zebra/modules/projects/domains"
+	"github.com/Hasal/zebra/pkg/constants"
 	"github.com/labstack/echo/v4"
 )
 

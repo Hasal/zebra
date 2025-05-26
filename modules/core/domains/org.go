@@ -5,8 +5,8 @@ package domains
 import (
 	"time"
 
-	"github.com/dzungtran/echo-rest-api/pkg/cue"
-	"github.com/dzungtran/echo-rest-api/pkg/utils"
+	"github.com/Hasal/zebra/pkg/cue"
+	"github.com/Hasal/zebra/pkg/utils"
 )
 
 type Org struct {

@@ -1,11 +1,11 @@
 package projects
 
 import (
-	"github.com/dzungtran/echo-rest-api/modules/core"
-	"github.com/dzungtran/echo-rest-api/modules/projects/handlers"
-	"github.com/dzungtran/echo-rest-api/modules/projects/repositories"
-	"github.com/dzungtran/echo-rest-api/modules/projects/usecases"
-	"github.com/dzungtran/echo-rest-api/pkg/middlewares"
+	"github.com/Hasal/zebra/modules/core"
+	"github.com/Hasal/zebra/modules/projects/handlers"
+	"github.com/Hasal/zebra/modules/projects/repositories"
+	"github.com/Hasal/zebra/modules/projects/usecases"
+	"github.com/Hasal/zebra/pkg/middlewares"
 	"github.com/labstack/echo/v4"
 	"go.uber.org/dig"
 )
